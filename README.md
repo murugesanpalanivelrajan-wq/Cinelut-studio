@@ -1,18 +1,23 @@
-# CINELUT STUDIO — Starter PWA
+# CINELUT STUDIO V2
 
-A mobile-first black-and-gold web app prototype.
+A browser-based photo editor that imports a photo and applies a real 3D `.cube` LUT locally.
 
-## Included
-- Responsive mobile UI
-- Photo import and preview
-- Six starter look presets (CSS-based visual approximations)
-- Intensity control and hold-to-compare interaction
-- PWA manifest and service worker
+## Features
+- Photo import (JPG, PNG and browser-supported image formats)
+- Import 3D `.cube` LUT files
+- Trilinear 3D LUT interpolation
+- LUT intensity control (0–100%)
+- Hold-to-compare original
+- PNG export
+- Local browser processing; photos are not uploaded
 
-## Important limitations
-This is a starter prototype, not yet a full Peek LUT replacement. The looks are CSS filter approximations, not mathematically accurate 3D LUTs. Full `.cube` parsing, real pixel-level LUT application, reliable filtered export, video grading, Lightroom preset export, user accounts, and cloud LUT library still need implementation.
+## Publish on GitHub Pages
+1. Extract this ZIP.
+2. Upload the individual files to the root of your GitHub repository (not the ZIP).
+3. Make sure `index.html` is directly in the repository root.
+4. Commit to `main`.
+5. Repository Settings → Pages → Deploy from a branch → `main` → `/(root)` → Save.
+6. Wait for the Pages deployment to finish, then open your Pages URL.
 
-## Run
-Upload these files to a static hosting service such as GitHub Pages, Netlify, or Replit, then open the hosted HTTPS address in Safari on iPhone. Use Safari Share → Add to Home Screen.
-
-No build step is required for this prototype.
+## Important
+This version is a photo LUT editor. It does not yet edit video, create Lightroom presets, or include a LUT marketplace. It supports 3D `.cube` LUT files, not `.look`, `.3dl`, or 1D LUT files. Very large images may be downscaled to a maximum dimension of 2600 pixels for browser performance.
