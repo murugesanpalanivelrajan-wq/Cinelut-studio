@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090909">
+  <title>CINELUT STUDIO</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">C</span><div><strong>CINELUT</strong><small>STUDIO</small></div></div>
+    <button class="icon-btn" aria-label="Favorites">☆</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">YOUR CREATIVE COLOR LAB</p>
+      <h1>Make every frame<br><em>cinematic.</em></h1>
+      <p class="sub">Discover looks. Shape your story.</p>
+      <label class="gold-btn upload-btn">＋ IMPORT PHOTO<input id="photoInput" type="file" accept="image/*" hidden></label>
+    </section>
+
+    <section class="editor panel">
+      <div class="section-head"><div><p class="eyebrow">PHOTO WORKSPACE</p><h2>Color Studio</h2></div><span class="live-pill">● READY</span></div>
+      <div class="preview-wrap" id="previewWrap">
+        <div class="empty-state" id="emptyState"><span>✦</span><b>Your preview appears here</b><small>Import a photo to begin editing</small></div>
+        <img id="photoPreview" alt="Photo preview" hidden>
+        <span class="preview-label">PREVIEW</span>
+      </div>
+      <div class="controls">
+        <div class="control-label"><label for="intensity">LOOK INTENSITY</label><output id="intensityValue">100%</output></div>
+        <input id="intensity" type="range" min="0" max="100" value="100">
+        <div class="control-label"><span>Original</span><span>Full look</span></div>
+      </div>
+      <div class="action-row">
+        <button class="outline-btn" id="compareBtn">HOLD TO COMPARE</button>
+        <button class="gold-btn" id="exportBtn">EXPORT PHOTO ↓</button>
+      </div>
+    </section>
+
+    <section class="looks-section">
+      <div class="section-head"><div><p class="eyebrow">CURATED COLLECTION</p><h2>Explore Looks</h2></div><span class="muted">FREE STARTER SET</span></div>
+      <div class="chips" id="categories">
+        <button class="chip active" data-category="All">All</button>
+        <button class="chip" data-category="Cinematic">Cinematic</button>
+        <button class="chip" data-category="Travel">Travel</button>
+        <button class="chip" data-category="Film">Film</button>
+        <button class="chip" data-category="Moody">Moody</button>
+      </div>
+      <div class="look-grid" id="lookGrid"></div>
+    </section>
+
+    <section class="formats panel">
+      <p class="eyebrow">CREATOR TOOLKIT</p><h2>One creative home.</h2>
+      <div class="format-row"><span>PHOTO LOOKS</span><b>In this starter build</b></div>
+      <div class="format-row"><span>.CUBE LUT IMPORT</span><b class="soon">Coming next</b></div>
+      <div class="format-row"><span>VIDEO COLOR GRADING</span><b class="soon">Coming next</b></div>
+      <div class="format-row"><span>LIGHTROOM PRESETS</span><b class="soon">Coming next</b></div>
+    </section>
+  </main>
+  <footer>© 2026 CINELUT STUDIO <span>CREATE YOUR LOOK.</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
